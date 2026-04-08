@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hydrothermal Vents</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a1628;color:#e0e8f0;width:800px;margin:0 auto;min-height:1100px;position:relative;overflow:hidden}
+.content{position:relative;z-index:2;padding:60px}
+.page-tag{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#4a7a9a;margin-bottom:12px}
+h2{font-family:'Playfair Display',serif;font-size:42px;font-weight:700;margin-bottom:6px;color:#c8e0f8}
+.lead{font-size:15px;color:#6a8aa8;line-height:1.6;margin-bottom:40px;max-width:550px}
+.vent-illustration{display:flex;justify-content:center;margin:24px 0 40px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:40px}
+.col h3{font-family:'Playfair Display',serif;font-size:20px;color:#cc8844;margin-bottom:12px}
+.col p{font-size:13px;line-height:1.7;color:#7a9ab8}
+.chemistry-row{display:flex;gap:16px;margin:24px 0}
+.chem-badge{background:rgba(200,120,40,0.12);border:1px solid rgba(200,120,40,0.25);border-radius:10px;padding:12px 16px;flex:1;text-align:center}
+.chem-formula{font-family:'Playfair Display',serif;font-size:22px;color:#cc8844;margin-bottom:4px}
+.chem-name{font-size:11px;color:#8a7a5a;letter-spacing:1px;text-transform:uppercase}
+.ecosystem-list{margin-top:32px}
+.eco-item{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-bottom:1px solid rgba(100,180,255,0.08)}
+.eco-item:last-child{border-bottom:none}
+.eco-icon{width:48px;height:48px;border-radius:12px;background:rgba(200,120,40,0.1);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.eco-name{font-family:'Playfair Display',serif;font-size:16px;color:#c8a868;margin-bottom:4px}
+.eco-desc{font-size:13px;color:#7a9ab8;line-height:1.5}
+.temp-bar{margin-top:32px;background:rgba(10,20,40,0.5);border-radius:12px;padding:24px;display:flex;align-items:center;gap:16px}
+.temp-labels{display:flex;justify-content:space-between;flex:1}
+.temp-label{font-size:10px;color:#6a8aa8;letter-spacing:1px}
+</style>
+</head>
+<body>
+<div class="content">
+<div class="page-tag">Chapter 03 - Ecosystem</div>
+<h2>Hydrothermal Vents</h2>
+<div class="lead">Oases of life on the ocean floor. Where superheated water erupts through cracks in the Earth's crust, entire ecosystems thrive without sunlight.</div>
+<div class="vent-illustration">
+<svg width="600" height="300" viewBox="0 0 600 300">
+  <defs>
+    <linearGradient id="smoke1" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#2a2018" stop-opacity="0.8"/><stop offset="100%" stop-color="#2a2018" stop-opacity="0"/></linearGradient>
+    <linearGradient id="smoke2" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#3a2a18" stop-opacity="0.6"/><stop offset="100%" stop-color="#3a2a18" stop-opacity="0"/></linearGradient>
+    <linearGradient id="heat" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#cc4422" stop-opacity="0.4"/><stop offset="40%" stop-color="#cc8844" stop-opacity="0.2"/><stop offset="100%" stop-color="#cc8844" stop-opacity="0"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1a1a14"/><stop offset="100%" stop-color="#0a0a08"/></linearGradient>
+  </defs>
+  <path d="M0,260 Q80,250 150,258 Q200,262 250,255 Q320,248 350,260 Q420,270 500,255 Q560,250 600,258 L600,300 L0,300 Z" fill="url(#floor)"/>
+  <path d="M270,260 L260,180 Q258,170 262,160 L265,100 Q268,90 275,85 L280,260" fill="#2a2018" stroke="#3a2a18" stroke-width="1"/>
+  <path d="M278,260 L282,170 Q285,155 290,140 L292,260" fill="#1a1810"/>
+  <ellipse cx="270" cy="260" rx="35" ry="10" fill="#2a2018"/>
+  <circle cx="258" cy="250" r="6" fill="#1a1810"/>
+  <circle cx="285" cy="252" r="5" fill="#2a1a10"/>
+  <ellipse cx="272" cy="70" rx="30" ry="40" fill="url(#smoke1)"/>
+  <ellipse cx="278" cy="50" rx="22" ry="30" fill="url(#smoke2)"/>
+  <ellipse cx="268" cy="30" rx="16" ry="20" fill="url(#smoke2)"/>
+  <ellipse cx="275" cy="100" rx="15" ry="50" fill="url(#heat)"/>
+  <g transform="translate(160,220)">
+    <line x1="0" y1="40" x2="-5" y2="0" stroke="#cc4433" stroke-width="3" stroke-linecap="round"/>
+    <line x1="10" y1="40" x2="8" y2="-5" stroke="#cc3322" stroke-width="3" stroke-linecap="round"/>
+    <line x1="20" y1="40" x2="22" y2="5" stroke="#cc4433" stroke-width="3" stroke-linecap="round"/>
+    <line x1="30" y1="40" x2="32" y2="2" stroke="#cc3322" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="-5" cy="-2" r="4" fill="#ff6644"/>
+    <circle cx="8" cy="-7" r="4" fill="#ff5533"/>
+    <circle cx="22" cy="3" r="3.5" fill="#ff6644"/>
+    <circle cx="32" cy="0" r="3" fill="#ff5533"/>
+  </g>
+  <g transform="translate(340,225)">
+    <line x1="0" y1="35" x2="3" y2="0" stroke="#cc4433" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="10" y1="35" x2="12" y2="-3" stroke="#cc3322" stroke-width="3" stroke-linecap="round"/>
+    <line x1="20" y1="35" x2="18" y2="2" stroke="#cc4433" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="3" cy="-2" r="3.5" fill="#ff6644"/>
+    <circle cx="12" cy="-5" r="4" fill="#ff5533"/>
+    <circle cx="18" cy="0" r="3" fill="#ff6644"/>
+  </g>
+  <g transform="translate(310,180)"><ellipse cx="0" cy="0" rx="8" ry="4" fill="#aa8866" fill-opacity="0.6"/></g>
+  <line x1="310" y1="90" x2="380" y2="70" stroke="#cc8844" stroke-width="0.5" stroke-dasharray="3"/>
+  <text x="385" y="74" font-size="11" fill="#cc8844" font-family="Inter,sans-serif">400C</text>
+</svg>
+</div>
+<div class="two-col">
+  <div class="col"><h3>Black Smokers</h3><p>Chimneys of metal sulfide deposits that spew superheated water at 350-400C. The smoke is dissolved minerals precipitating on contact with near-freezing seawater, building structures up to 60 metres tall.</p></div>
+  <div class="col"><h3>Chemosynthesis</h3><p>Unlike surface ecosystems powered by photosynthesis, vent communities run on chemosynthesis - bacteria oxidize hydrogen sulfide to produce energy, forming the base of an independent food chain.</p></div>
+</div>
+<div class="chemistry-row">
+  <div class="chem-badge"><div class="chem-formula">H2S</div><div class="chem-name">Hydrogen Sulfide</div></div>
+  <div class="chem-badge"><div class="chem-formula">CH4</div><div class="chem-name">Methane</div></div>
+  <div class="chem-badge"><div class="chem-formula">Fe2+</div><div class="chem-name">Iron</div></div>
+  <div class="chem-badge"><div class="chem-formula">Mn2+</div><div class="chem-name">Manganese</div></div>
+</div>
+<div class="ecosystem-list">
+  <div class="eco-item">
+    <div class="eco-icon"><svg width="24" height="24" viewBox="0 0 24 24"><line x1="12" y1="24" x2="12" y2="6" stroke="#cc4433" stroke-width="2.5" stroke-linecap="round"/><circle cx="12" cy="4" r="3" fill="#ff5533"/></svg></div>
+    <div><div class="eco-name">Giant Tube Worms</div><div class="eco-desc">Riftia pachyptila. Up to 2.4m long. No mouth, no gut - entirely dependent on chemosynthetic bacteria.</div></div>
+  </div>
+  <div class="eco-item">
+    <div class="eco-icon"><svg width="24" height="24" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="8" ry="5" fill="none" stroke="#cc8844" stroke-width="1.5"/></svg></div>
+    <div><div class="eco-name">Yeti Crab</div><div class="eco-desc">Kiwa hirsuta. Covered in silky bristles that farm bacteria. Waves its arms over vent fluid to feed microbes, then eats them.</div></div>
+  </div>
+  <div class="eco-item">
+    <div class="eco-icon"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M6,18 Q12,6 18,18" fill="none" stroke="#cc8844" stroke-width="1.5"/><circle cx="12" cy="8" r="3" fill="none" stroke="#cc8844" stroke-width="1"/></svg></div>
+    <div><div class="eco-name">Scaly-foot Snail</div><div class="eco-desc">Chrysomallon squamiferum. The only animal known to incorporate iron sulfide into its skeleton. Wears a suit of iron armour.</div></div>
+  </div>
+</div>
+<div class="temp-bar">
+  <div style="flex:1">
+    <div style="width:100%;height:12px;border-radius:6px;background:linear-gradient(90deg,#2244aa,#4488cc,#cc8844,#ff4422)"></div>
+    <div class="temp-labels" style="display:flex;justify-content:space-between;margin-top:6px">
+      <span class="temp-label">2C Ambient</span>
+      <span class="temp-label">60C Diffuse</span>
+      <span class="temp-label">200C</span>
+      <span class="temp-label">400C Vent</span>
+    </div>
+  </div>
+</div>
+</div>
+</body>
+</html>
