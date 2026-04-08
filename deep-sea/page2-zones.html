@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ocean Depth Zones</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a1628;color:#e0e8f0;width:800px;margin:0 auto;min-height:1100px;position:relative;overflow:hidden}
+.content{position:relative;z-index:2;padding:60px}
+.page-tag{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#4a7a9a;margin-bottom:12px}
+h2{font-family:'Playfair Display',serif;font-size:42px;font-weight:700;margin-bottom:8px;color:#c8e0f8}
+.lead{font-size:15px;color:#6a8aa8;line-height:1.6;margin-bottom:48px;max-width:500px}
+.zones-container{display:flex;gap:24px;height:800px}
+.depth-scale{width:60px;position:relative;display:flex;flex-direction:column;justify-content:space-between;padding:10px 0}
+.depth-scale .tick{font-size:10px;color:#4a6a8a;text-align:right;width:100%}
+.zones-visual{flex:1;display:flex;flex-direction:column;gap:4px;border-radius:16px;overflow:hidden}
+.zone{flex:1;padding:20px 24px;display:flex;flex-direction:column;justify-content:center;position:relative;transition:all 0.3s}
+.zone-name{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;margin-bottom:4px}
+.zone-depth{font-size:11px;letter-spacing:1px;text-transform:uppercase;opacity:0.7;margin-bottom:8px}
+.zone-desc{font-size:13px;line-height:1.5;opacity:0.8;max-width:400px}
+.zone-icon{position:absolute;right:24px;top:50%;transform:translateY(-50%);opacity:0.15;font-size:48px}
+.z1{background:linear-gradient(135deg,#1a5a8a,#1a4a7a)}
+.z2{background:linear-gradient(135deg,#14446a,#0f3a5e)}
+.z3{background:linear-gradient(135deg,#0f3050,#0a2540)}
+.z4{background:linear-gradient(135deg,#0a1e38,#071828)}
+.z5{background:linear-gradient(135deg,#060f1e,#040a14)}
+.creatures-strip{display:flex;gap:16px;margin-top:24px}
+.creature-chip{display:flex;align-items:center;gap:8px;background:rgba(100,180,255,0.08);border:1px solid rgba(100,180,255,0.15);border-radius:20px;padding:6px 14px;font-size:12px;color:#7ab4dd}
+</style>
+</head>
+<body>
+<div class="content">
+<div class="page-tag">Chapter 01</div>
+<h2>The Five Zones</h2>
+<div class="lead">The ocean is divided into five vertical zones, each with dramatically different conditions for life.</div>
+<div class="zones-container">
+<div class="depth-scale">
+  <div class="tick">0m</div>
+  <div class="tick">200m</div>
+  <div class="tick">1,000m</div>
+  <div class="tick">4,000m</div>
+  <div class="tick">6,000m</div>
+  <div class="tick">11,000m</div>
+</div>
+<div class="zones-visual">
+  <div class="zone z1">
+    <div class="zone-name">Sunlight Zone</div>
+    <div class="zone-depth">Epipelagic · 0–200m</div>
+    <div class="zone-desc">Warmest layer. Enough light for photosynthesis. Home to most marine life — tuna, sharks, dolphins, coral reefs.</div>
+  </div>
+  <div class="zone z2">
+    <div class="zone-name">Twilight Zone</div>
+    <div class="zone-depth">Mesopelagic · 200–1,000m</div>
+    <div class="zone-desc">Dim blue light fades to black. Many creatures migrate vertically each day. Bioluminescence becomes common.</div>
+  </div>
+  <div class="zone z3">
+    <div class="zone-name">Midnight Zone</div>
+    <div class="zone-depth">Bathypelagic · 1,000–4,000m</div>
+    <div class="zone-desc">Complete darkness. Near-freezing temperatures. Giant squid, anglerfish, and other bizarre predators patrol here.</div>
+  </div>
+  <div class="zone z4">
+    <div class="zone-name">Abyssal Zone</div>
+    <div class="zone-depth">Abyssopelagic · 4,000–6,000m</div>
+    <div class="zone-desc">Crushing pressure — 600x surface atmosphere. Life clusters around hydrothermal vents and whale falls.</div>
+  </div>
+  <div class="zone z5">
+    <div class="zone-name">Hadal Zone</div>
+    <div class="zone-depth">Hadopelagic · 6,000–11,000m</div>
+    <div class="zone-desc">Ocean trenches. The deepest point: Challenger Deep at 10,935m. Amphipods and xenophyophores survive here.</div>
+  </div>
+</div>
+</div>
+<div class="creatures-strip">
+  <div class="creature-chip">Anglerfish</div>
+  <div class="creature-chip">Giant Squid</div>
+  <div class="creature-chip">Dumbo Octopus</div>
+  <div class="creature-chip">Tube Worms</div>
+</div>
+</div>
+</body>
+</html>
